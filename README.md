@@ -254,7 +254,6 @@ Bu proje geliştirme sürecinde:
 
 - [ ] Kullanıcı hesapları ve favoriler
 - [ ] Araç karşılaştırma özelliği
-- [ ] Mobil uygulama
 - [ ] Gerçek zamanlı fiyat entegrasyonu
 - [ ] Satıcı yönlendirmesi
 - [ ] Daha fazla araç (100+)
@@ -272,9 +271,12 @@ Bu proje eğitim amaçlı geliştirilmiştir.
 **[Magomed UMKHANOV]**
 - GitHub: [@umkhanov](https://github.com/umkhanov)
 
+**[Suhail Khaleqi]**
+- GitHub: [@suhailkhaleqi](https://github.com/suhailkhaleqi)
+
 ---
 
-## 🙏 Teşekkürler
+## Teşekkürler
 
 - **Google Gemini** - AI API
 - **Anthropic Claude** - Geliştirme desteği
