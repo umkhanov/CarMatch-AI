@@ -1,5 +1,5 @@
 // Backend API URL (change for production deployment)
-const BACKEND_URL = 'http://localhost:5001/api/recommend';
+const BACKEND_URL = 'http://localhost:5000/api/recommend';
 
 // DOM Elements
 const searchBtn = document.getElementById('searchBtn');

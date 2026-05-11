@@ -2,7 +2,7 @@
 
 **AI-Powered Car Recommendation System** | Yapay Zeka Destekli Araç Öneri Platformu
 
-[![Python](https://img.shields.io/badge/Python-3.14-blue.svg)](https://python.org)
+[![Python](https://img.shields.io/badge/Python-3.12-blue.svg)](https://python.org)
 [![Flask](https://img.shields.io/badge/Flask-3.0.0-green.svg)](https://flask.palletsprojects.com/)
 [![Google Gemini](https://img.shields.io/badge/AI-Google%20Gemini-orange.svg)](https://ai.google.dev/)
 
@@ -58,7 +58,7 @@ Kullanıcı Sorgusu
 ## 🛠️ Teknolojiler
 
 ### Backend
-- **Python 3.14** - Core language
+- **Python 3.12** - Core language
 - **Flask 3.0** - Web framework
 - **Pandas** - Data processing
 - **Google Gemini 2.0 API** - AI text generation
@@ -78,7 +78,7 @@ Kullanıcı Sorgusu
 ## 📂 Proje Yapısı
 
 ```
-CarMatch-AI/
+carmatch-ai/
 ├── frontend/
 │   ├── index.html          # Ana sayfa
 │   ├── style.css           # Stil dosyası
@@ -97,6 +97,15 @@ CarMatch-AI/
 
 ---
 
+## 📸 Screenshots
+
+<p align="center">
+  <img src="screenshots/home-page.png" width="38%">
+  <img src="screenshots/recommendations.png" width="45%">
+</p>
+
+---
+
 ## 🚀 Kurulum ve Çalıştırma
 
 ### Gereksinimler
@@ -107,8 +116,8 @@ CarMatch-AI/
 
 ```bash
 # Depoyu klonlayın
-git clone https://github.com/username/CarMatch-AI.git
-cd CarMatch-AI
+git clone https://github.com/umkhanov/carmatch-ai.git
+cd carmatch-ai
 
 # Virtual environment oluşturun
 python3 -m venv venv
@@ -171,27 +180,12 @@ const BACKEND_URL = 'http://localhost:5000/api/recommend';
 
 ---
 
-## 🧠 Ajan Detayları
+## 🧠 Agent Pipeline
 
-### Ajan 1: Query Analyzer
-- **Görev:** Kullanıcı sorgusunu analiz etme
-- **Teknoloji:** Regex + Google Gemini AI
-- **Çıktı:** Kriterler (fiyat, yakıt, gövde tipi, öncelikler)
-
-### Ajan 2: Filter Agent
-- **Görev:** Veritabanını filtreleme
-- **Teknoloji:** Pandas DataFrame
-- **Çıktı:** Kriterlere uygun araçlar
-
-### Ajan 3: Ranking Agent
-- **Görev:** Utility score hesaplama
-- **Formül:** `0.4×Fiyat + 0.3×Yakıt + 0.3×Güç`
-- **Çıktı:** En iyi 5 araç
-
-### Ajan 4: LLM Agent
-- **Görev:** Doğal dil açıklama üretme
-- **Teknoloji:** Google Gemini 2.0 Flash
-- **Çıktı:** Türkçe, kullanıcı dostu açıklama
+- Query Analyzer Agent
+- Filter Agent
+- Ranking Agent
+- LLM Explanation Agent
 
 ---
 
@@ -238,34 +232,6 @@ Response:
 
 ---
 
-## 🎓 Öğrenim Çıktıları
-
-Bu proje geliştirme sürecinde:
-- ✅ **Agentic AI** mimarisi tasarladık
-- ✅ **Natural Language Processing** uyguladık
-- ✅ **RESTful API** geliştirdik
-- ✅ **Google Gemini API** entegre ettik
-- ✅ **Full-stack deployment** gerçekleştirdik
-- ✅ **Data processing** ile çalıştık (Pandas)
-
----
-
-## 🚧 Gelecek Geliştirmeler
-
-- [ ] Kullanıcı hesapları ve favoriler
-- [ ] Araç karşılaştırma özelliği
-- [ ] Gerçek zamanlı fiyat entegrasyonu
-- [ ] Satıcı yönlendirmesi
-- [ ] Daha fazla araç (100+)
-
----
-
-## 📜 Lisans
-
-Bu proje eğitim amaçlı geliştirilmiştir.
-
----
-
 ## 👤 Geliştirici
 
 **[Magomed UMKHANOV]**
@@ -273,15 +239,3 @@ Bu proje eğitim amaçlı geliştirilmiştir.
 
 **[Suhail Khaleqi]**
 - GitHub: [@suhailkhaleqi](https://github.com/suhailkhaleqi)
-
----
-
-## Teşekkürler
-
-- **Google Gemini** - AI API
-- **Anthropic Claude** - Geliştirme desteği
-- **Render / GitHub Pages** - Hosting
-
----
-
-⭐ Bu projeyi beğendiyseniz yıldız vermeyi unutmayın!
